@@ -1,2 +1,7 @@
 Me llamo Omar Zini
 Tengo 44 anos
+
+##nacionalidad
+
+-Italiana
+-Brescia
