@@ -16,3 +16,7 @@ DE WULF
 Belgium
 Antwerp
 Italy
+
+- A "merge" on the remote is called a "pull request" or "merge request".
+
+    - git push <WHERE> <WHAT>
